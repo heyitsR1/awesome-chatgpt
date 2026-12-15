@@ -167,6 +167,7 @@
 
 - [Conversation Saving](https://github.com/jcubic/chat-gpt) - Save your ChatGPT conversation.
 - [ChatGPT Export](https://github.com/yaph/chatgpt-export) - Export ChatGPT conversations to Markdown files.
+- [ChatZippy](https://chromewebstore.google.com/detail/chatzippy-chatgpt-exporte/oklibpdnbjamgojhpplgpjcfcaolgoej) - Export ChatGPT chats and projects with their files to PDF, Markdown, JSON or ZIP, and back up a whole account to a local folder.
 
 ## CLI tools
 
